@@ -55,6 +55,7 @@ This repo is a submodule of the [tkhq/docs](https://github.com/tkhq/docs) reposi
 | [Zama Confidential Tokens](./examples/zama-confidential-tokens.mdx) | Shield, transfer, and unshield ERC-20 tokens with on-chain FHE encryption using Turnkey wallets | Zama |
 | [Compass](./examples/compass.mdx) | Build DeFi transactions across yield, credit, RWAs, and perps — Aave, Morpho, Pendle, Ondo and more — with the Compass API, signed by Turnkey wallets | Compass Labs |
 | [Canopy](./examples/canopy-deposits.mdx) | Fund Turnkey Ethereum accounts with Canopy deposits and verify signed settlement notifications | Canopy |
+| [ASI Names](./examples/asi-names.mdx) | Register a `.asi` name for an agent, build EIP-712 payment policies from names, and check an x402 payee by name before Turnkey signs | ASI Names |
 
 ---
 
